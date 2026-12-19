@@ -7,11 +7,11 @@ import org.openqa.selenium.firefox.FirefoxDriver;
 import org.openqa.selenium.ie.InternetExplorerDriver;
 import org.openqa.selenium.safari.SafariDriver;
 
-public class Driver_Manager {
+public class DriverManager {
 	
 	 static WebDriver driver;
 	
-	public static WebDriver getBrower(String browser) {
+	public static WebDriver getBrowser(String browser) {
 		
 		if(browser.equalsIgnoreCase("Chrome")) {
 			 driver = new ChromeDriver();
@@ -34,5 +34,7 @@ public class Driver_Manager {
 		return driver;
 		
 	}
+
+	
 
 }

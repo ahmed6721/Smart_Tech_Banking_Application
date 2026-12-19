@@ -6,7 +6,7 @@ import java.io.FileNotFoundException;
 import java.io.IOException;
 import java.util.Properties;
 
-public class Base_Config {
+public class BaseConfig {
 	
 	
 	public static String getconfig( String key)  {

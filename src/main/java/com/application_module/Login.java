@@ -2,41 +2,41 @@ package com.application_module;
 
 
 
+
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.asserts.SoftAssert;
 
-import com.driver_manager.Base_Config;
-import com.driver_manager.Driver_Manager;
-import com.selenum.page_object_module.Selenum_Page_Object_Module;
+import com.driver_manager.BaseConfig;
+import com.driver_manager.DriverManager;
+import com.selenum.page_object_module.SeleniumPageObjectModel;
+
+
 
 public class Login {
 	
-	
-public WebDriver login()  {
-		
-		//WebDriver driver = new ChromeDriver();
-		WebDriver driver = Driver_Manager.getBrower("FIREfox");
-		driver.manage().window().maximize();
-		driver.get(Base_Config.getconfig("URL"));
-		//Selenum_Page_Object_Module pom=new Selenum_Page_Object_Module();
-		new Selenum_Page_Object_Module(driver).getUser().sendKeys(Base_Config.getconfig("USER_NAME"));
-		new Selenum_Page_Object_Module(driver).getPassword().sendKeys(Base_Config.getconfig("PASSWORD"));
-		new Selenum_Page_Object_Module(driver).getLogin().click();
-		boolean result = new Selenum_Page_Object_Module(driver).getLogout().isDisplayed();
-		
-		SoftAssert softAssert = new SoftAssert();
-		softAssert.assertEquals(result, result);
-		softAssert.assertAll();
-		//driver.quit();
-		
-		return driver;
-		
-		
-		
-		
-		
-		
-	}
-	
+	// Basic Selenium login code
+		public WebDriver getLogin()  {
+			WebDriver driver =DriverManager.getBrowser("Edge");//1
+			driver.manage().window().maximize();
 
-}
+			driver.get(BaseConfig.getconfig("URL"));//2
+			
+			//SeleniumPageObjectModel pom = new SeleniumPageObjectModel(driver);
+			//3
+			new SeleniumPageObjectModel(driver).getUser().sendKeys(BaseConfig.getconfig("USER_NAME"));
+			new SeleniumPageObjectModel(driver).getPassword().sendKeys(BaseConfig.getconfig("PASSWORD"));
+			new SeleniumPageObjectModel(driver).getLogin().click();
+			//4
+			boolean logOutBtnIsDisplayed = new SeleniumPageObjectModel(driver).getLogOut().isDisplayed();
+
+			SoftAssert sa = new SoftAssert();
+			sa.assertEquals(logOutBtnIsDisplayed, logOutBtnIsDisplayed);
+			sa.assertAll();
+
+			//driver.quit();
+			return driver;
+		}
+
+	}
