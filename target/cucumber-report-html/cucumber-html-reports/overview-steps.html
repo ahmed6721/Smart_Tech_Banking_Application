@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+<script src="js/jquery.min.js"></script>
+<script src="js/jquery.tablesorter.min.js"></script>
+<script src="js/Chart.min.js"></script>
+<script src="js/moment.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+
+<link rel="stylesheet" href="css/bootstrap.min.css" type="text/css"/>
+<link rel="stylesheet" href="css/cucumber.css" type="text/css"/>
+<link rel="stylesheet" href="css/font-awesome.min.css"/>
+<link rel="shortcut icon" href="images/favicon.png"/>
+
+<script>
+$(document).ready(function() {
+    // this will tell tablesorter to try looking for the data-value attribute
+    // if present, it'll sort by that instead
+    // otherwise, it'll sort by the text content of the table cell
+    $("#tablesorter").tablesorter({
+        textAttribute: 'data-value',
+        // ignores the first row of the header, the 'scenario', 'steps', since
+        // sorting those doesn't make sense
+        selectorHeaders: '> thead tr:not(.dont-sort) th',
+        // use a stable sort
+        sortStable: true
+    });
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+<title>Cucumber Reports (no 1) - Steps Overview</title>
+
+</head>
+<body>
+
+<nav class="navbar navbar-default navbar-fixed-top" id="navigation">
+  <div class="container-fluid">
+    <div class="collapse navbar-collapse">
+      <p class="navbar-text navbar-left">Cucumber Report</p>
+      <ul class="nav navbar-nav navbar-right">
+        <li role="presentation" ><a href="overview-features.html">Features</a></li>
+        <li role="presentation" ><a href="overview-tags.html">Tags</a></li>
+        <li role="presentation"     class="active" ><a href="overview-steps.html">Steps</a></li>
+        <li role="presentation" ><a href="overview-failures.html">Failures</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container-fluid">
+  <div class="col-md-5 col-md-offset-1">
+
+<table class="table table-bordered" id="build-info">
+  <thead>
+    <tr>
+      <th>Project</th>
+        <th>Number</th>
+      <th>Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="info">
+      <td>ExecutionResult</td>
+        <td>1</td>
+      <td>27 Dec 2026, 15:35</td>
+    </tr>
+  </tbody>
+</table>
+
+  </div>
+  <div class="col-md-3 col-md-offset-2">
+  </div>
+</div>
+
+
+<div id="report-lead" class="container-fluid">
+  <div class="col-md-10 col-md-offset-1">
+    <h2>Steps Statistics</h2>
+      <p>The following graph shows step statistics for this build. Below list is based on results.
+ step does not provide information about result then is not listed below.
+ Additionally @Before and @After are not counted because they are part of the scenarios, not steps.</p>
+  </div>
+</div>
+
+<div class="container-fluid" id="report">
+  <div class="row">
+    <div class="col-md-10 col-md-offset-1">
+      <table id="tablesorter" class="stats-table table-hover">
+
+        <thead>
+          <tr class="header">
+            <th>Implementation</th>
+            <th>Occurrences</th>
+            <th>Average duration</th>
+            <th>Max duration</th>
+            <th>Total durations</th>
+            <th>Ratio</th>
+          </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+              <td class="location">com.cucumber.sepdef.Step_Def.closeBrowserAfterScenario()</td>
+              <td>16</td>
+              <td class="duration" data-value="1133628525">1.133</td>
+              <td class="duration" data-value="1133628525">1.890</td>
+              <td class="duration" data-value="18138056400">18.138</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.sepdef.Step_Def.detail_staement_display_or_not()</td>
+              <td>2</td>
+              <td class="duration" data-value="42244150">0.042</td>
+              <td class="duration" data-value="42244150">0.045</td>
+              <td class="duration" data-value="84488300">0.084</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.sepdef.Step_Def.go_to_account_page()</td>
+              <td>16</td>
+              <td class="duration" data-value="146825987">0.146</td>
+              <td class="duration" data-value="146825987">0.185</td>
+              <td class="duration" data-value="2349215800">2.349</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.sepdef.Step_Def.go_to_application()</td>
+              <td>16</td>
+              <td class="duration" data-value="332615143">0.332</td>
+              <td class="duration" data-value="332615143">0.393</td>
+              <td class="duration" data-value="5321842300">5.321</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.sepdef.Step_Def.need_login_with_valid_credential(java.lang.String,java.lang.String)</td>
+              <td>16</td>
+              <td class="duration" data-value="557917912">0.557</td>
+              <td class="duration" data-value="557917912">0.649</td>
+              <td class="duration" data-value="8926686600">8.926</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.sepdef.Step_Def.open_browser()</td>
+              <td>16</td>
+              <td class="duration" data-value="1143085343">1.143</td>
+              <td class="duration" data-value="1143085343">2.176</td>
+              <td class="duration" data-value="18289365500">18.289</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.sepdef.Step_Def.table_display_or_not()</td>
+              <td>4</td>
+              <td class="duration" data-value="34607250">0.034</td>
+              <td class="duration" data-value="34607250">0.052</td>
+              <td class="duration" data-value="138429000">0.138</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.sepdef.Step_Def.validate_data_match_with(java.lang.String,java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="264330700">0.264</td>
+              <td class="duration" data-value="264330700">0.264</td>
+              <td class="duration" data-value="264330700">0.264</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.sepdef.Step_Def.validate_data_not_match_with(java.lang.String,java.lang.String)</td>
+              <td>1</td>
+              <td class="duration" data-value="255274500">0.255</td>
+              <td class="duration" data-value="255274500">0.255</td>
+              <td class="duration" data-value="255274500">0.255</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.sepdef.Step_Def.validate_monthly_statement(java.lang.String,java.lang.String,java.lang.String)</td>
+              <td>3</td>
+              <td class="duration" data-value="124419200">0.124</td>
+              <td class="duration" data-value="124419200">0.181</td>
+              <td class="duration" data-value="373257600">0.373</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.sepdef.Step_Def.validate_monthly_statement_not_match(java.lang.String,java.lang.String,java.lang.String)</td>
+              <td>2</td>
+              <td class="duration" data-value="129623050">0.129</td>
+              <td class="duration" data-value="129623050">0.181</td>
+              <td class="duration" data-value="259246100">0.259</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.sepdef.Step_Def.validate_test_data_match_with(java.lang.String,java.lang.String,java.lang.String)</td>
+              <td>2</td>
+              <td class="duration" data-value="193353200">0.193</td>
+              <td class="duration" data-value="193353200">0.268</td>
+              <td class="duration" data-value="386706400">0.386</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.sepdef.Step_Def.validate_test_data_not_match_with(java.lang.String,java.lang.String,java.lang.String)</td>
+              <td>2</td>
+              <td class="duration" data-value="263153650">0.263</td>
+              <td class="duration" data-value="263153650">0.266</td>
+              <td class="duration" data-value="526307300">0.526</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.sepdef.Step_Def.validate_yearly_statement(java.lang.String,java.lang.String)</td>
+              <td>3</td>
+              <td class="duration" data-value="127469500">0.127</td>
+              <td class="duration" data-value="127469500">0.168</td>
+              <td class="duration" data-value="382408500">0.382</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">com.cucumber.sepdef.Step_Def.validate_yearly_statement_not_match(java.lang.String,java.lang.String)</td>
+              <td>2</td>
+              <td class="duration" data-value="121605300">0.121</td>
+              <td class="duration" data-value="121605300">0.194</td>
+              <td class="duration" data-value="243210600">0.243</td>
+              <td class="passed">100.00%</td>
+            </tr>
+        </tbody>
+
+        <tfoot class="total">
+          <tr>
+            <td>15</td>
+            <td>102</td>
+            <td class="duration">0.548</td>
+            <td class="duration">18.289</td>
+            <td class="duration">55.938</td>
+            <td>Totals</td>
+          </tr>
+        </tfoot>
+
+      </table>
+    </div>
+  </div>
+</div>
+
+
+<nav class="navbar navbar-default" id="footer">
+  <div class="container-fluid">
+    <p class="navbar-text navbar-right">
+        <small>generate Cucumber HTML reports via:&nbsp;</small>
+        <a class="navbar-link" href="https://github.com/jenkinsci/cucumber-reports-plugin">Jenkins Plugin</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-reporting">Standalone</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-sandwich">Sandwich</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/maven-cucumber-reporting">Maven</a>
+        &nbsp;&nbsp;
+    </p>
+  </div>
+</nav>
+
+</body>
+</html>

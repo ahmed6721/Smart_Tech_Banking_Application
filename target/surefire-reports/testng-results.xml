@@ -1,11 +1,287 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="0" passed="0" failed="0" skipped="0">
+<testng-results ignored="0" total="16" passed="16" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-12T23:15:51 EST" name="Surefire suite" finished-at="2026-12-12T23:15:51 EST" duration-ms="6">
+  <suite started-at="2026-12-27T15:34:55 EST" name="Suite" finished-at="2026-12-27T15:35:51 EST" duration-ms="56886">
     <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.run.Runner_File@2145b572]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
     </groups>
-    <test started-at="2026-12-12T23:15:51 EST" name="Surefire test" finished-at="2026-12-12T23:15:51 EST" duration-ms="6">
-    </test> <!-- Surefire test -->
-  </suite> <!-- Surefire suite -->
+    <test started-at="2026-12-27T15:34:55 EST" name="Test" finished-at="2026-12-27T15:35:51 EST" duration-ms="56886">
+      <class name="com.test.run.Runner_File">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.test.run.Runner_File@2145b572]" started-at="2026-12-27T15:34:55 EST" name="setUpClass" finished-at="2026-12-27T15:34:55 EST" duration-ms="594" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@1c74d19]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.run.Runner_File@2145b572]" started-at="2026-12-27T15:34:55 EST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-27T15:35:01 EST" duration-ms="5553" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As a user of smartech Online banking, validate account table"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Account function test"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.run.Runner_File@2145b572]" started-at="2026-12-27T15:35:01 EST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-27T15:35:04 EST" duration-ms="3599" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As a user of smartech Online banking, validate account table"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Account function test"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.run.Runner_File@2145b572]" started-at="2026-12-27T15:35:04 EST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-27T15:35:08 EST" duration-ms="3521" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As a user of smartech Online banking, validate account table"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Account function test"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.run.Runner_File@2145b572]" started-at="2026-12-27T15:35:08 EST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-27T15:35:12 EST" duration-ms="3844" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As a user of smartech Online banking, validate account table"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Account function test"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.run.Runner_File@2145b572]" started-at="2026-12-27T15:35:12 EST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-27T15:35:16 EST" duration-ms="4175" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As a user of smartech Online banking, validate Detail statements"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Account function test"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.run.Runner_File@2145b572]" started-at="2026-12-27T15:35:16 EST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-27T15:35:19 EST" duration-ms="2861" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As a user of smartech Online banking, validate Detail statements"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Account function test"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.run.Runner_File@2145b572]" started-at="2026-12-27T15:35:19 EST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-27T15:35:22 EST" duration-ms="2757" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As a user of smartech Online banking, validate monthly statement"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Account function test"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.run.Runner_File@2145b572]" started-at="2026-12-27T15:35:22 EST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-27T15:35:25 EST" duration-ms="3868" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As a user of smartech Online banking, validate monthly statement"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Account function test"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.run.Runner_File@2145b572]" started-at="2026-12-27T15:35:25 EST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-27T15:35:28 EST" duration-ms="2888" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As a user of smartech Online banking, validate monthly statement"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Account function test"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.run.Runner_File@2145b572]" started-at="2026-12-27T15:35:28 EST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-27T15:35:32 EST" duration-ms="3218" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As a user of smartech Online banking, validate incorrect monthly statement"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Account function test"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.run.Runner_File@2145b572]" started-at="2026-12-27T15:35:32 EST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-27T15:35:35 EST" duration-ms="3248" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As a user of smartech Online banking, validate incorrect monthly statement"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Account function test"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.run.Runner_File@2145b572]" started-at="2026-12-27T15:35:35 EST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-27T15:35:38 EST" duration-ms="3074" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As a user of smartech Online banking, validate yearly statement"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Account function test"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.run.Runner_File@2145b572]" started-at="2026-12-27T15:35:38 EST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-27T15:35:41 EST" duration-ms="3567" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As a user of smartech Online banking, validate yearly statement"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Account function test"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.run.Runner_File@2145b572]" started-at="2026-12-27T15:35:41 EST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-27T15:35:45 EST" duration-ms="3206" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As a user of smartech Online banking, validate yearly statement"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Account function test"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.run.Runner_File@2145b572]" started-at="2026-12-27T15:35:45 EST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-27T15:35:47 EST" duration-ms="2706" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As a user of smartech Online banking, validate incorrect yearly statement"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Account function test"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.test.run.Runner_File@2145b572]" started-at="2026-12-27T15:35:47 EST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-27T15:35:51 EST" duration-ms="3987" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As a user of smartech Online banking, validate incorrect yearly statement"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Account function test"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.test.run.Runner_File@2145b572]" started-at="2026-12-27T15:35:51 EST" name="tearDownClass" finished-at="2026-12-27T15:35:51 EST" duration-ms="154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- com.test.run.Runner_File -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
 </testng-results>
